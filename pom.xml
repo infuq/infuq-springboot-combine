@@ -5,7 +5,8 @@
 
     <groupId>com.infuq</groupId>
     <artifactId>spring-boot-combine</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
+    <packaging>jar</packaging>
 
     <name>springboot-combine</name>
     <description>springboot combine</description>
@@ -25,7 +26,7 @@
         <commons-lang3.version>3.12.0</commons-lang3.version>
         <commons-collections.version>3.2.2</commons-collections.version>
         <spring-boot.version>2.3.2.RELEASE</spring-boot.version>
-        <infuq-common.version>1.0.0</infuq-common.version>
+        <infuq-common.version>1.0.1</infuq-common.version>
         <com.alibaba-fastjson.version>1.2.73</com.alibaba-fastjson.version>
     </properties>
 
